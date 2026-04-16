@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" >
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Single page developer portfolio</title>
+    
+    
+    <link rel="stylesheet" href="styles-for-main-container.css">
+    
+      <link rel="stylesheet" href="styles-for-cardcomponent.css">
+    
+    <link href=
+    "https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap" 
+    rel="stylesheet">
+    
+  </head>
+  <body>
+    
+    <main class="main-container"></main>
+    
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    
+    
+    <script src="CardComponent.jsx" type="text/babel"></script>
+    
+    <script type="text/babel">
+      
+
+
+       function App(){
+        
+         return(
+         <>
+          <div className="flex-part">
+             <h1 className="delivery-part">Reliable, efficient delivery</h1>
+             <h1 className="technology-part">Powered by Technology</h1>
+             <p>Our Artificial Intelligence powered tools use millions of 
+                project data points to ensure that your project is successful
+                </p>
+          </div>
+         <div className="grid-part">
+          <CardComponent 
+          title="Supervisor" 
+          description="Monitors activity to identify project roadblocks"
+          className="supervisor-part"
+          picture="./images/icon-supervisor.svg"
+          />
+           <CardComponent 
+          title="Team Builder" 
+          description="Scans our talent network to create the optimal team for your project"
+          className="builder-part"
+          picture="./images/icon-team-builder.svg"
+          />
+           <CardComponent 
+          title="Karma" 
+          description="Regularly evaluates our talent to ensure quality"
+          className="karma-part"
+          picture="./images/icon-karma.svg"
+          />
+           <CardComponent 
+          title="Calculator" 
+          description="Uses data from past projects to provide better delivery estimates"
+          className="calculator-part"
+          picture="./images/icon-Calculator.svg"
+          />
+          </div>
+          </>
+        )
+       }
+      const container = document.querySelector('.main-container');
+      ReactDOM.createRoot(container).render(<App />);
+    </script>
+  </body>
+</html>
