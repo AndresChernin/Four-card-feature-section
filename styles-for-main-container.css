@@ -1,5 +1,5 @@
 :root{
-    --body-background-color:hsl(163, 64%, 98%);
+    --body-background-color:hsl(0, 0%, 96%);
     --card-component-bg-color:hsl(0, 0%, 100%);
     /*--color-of-h:hsl(212, 21%, 14%);*/
     --color-of-dark-text:hsl(234, 12%, 34%);
@@ -29,17 +29,16 @@ body{
     margin:0;
     
     font-family: 'Poppins',sans-serif;
-    min-height: 100vh;
+    
     padding: 3rem 0; 
 }
-h1,p{
+h1,h2,h3,p{
     padding:0;
     margin:0;
 }
 .main-container{
     width:min(65rem,90%);
-    background-color: var(--container-bg-color);
-    border-radius: var(--container-border-radius);
+    
     display:flex;
     flex-direction: column;
     overflow: hidden;
@@ -67,7 +66,7 @@ h1,p{
     color:var(--color-of-hell-text);
 }
 .technology-part{
-    font-size: 600;
+    font-weight: 600;
     font-size: clamp(1.5rem, 2.5vw, 2.2rem);
     color:var(--color-of-dark-text);
 }
