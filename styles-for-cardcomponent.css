@@ -1,0 +1,48 @@
+:root{
+    --card-part-padding-left:2rem;
+    --card-part-title-size:1.2rem;
+    --card-part-padding-top:2rem;
+    --card-part-padding-bottom:2.5rem;
+    --description-padding-top:0.5rem;
+    --description-padding-bottom:2.5rem;
+    --card-part-border-radius:0.65rem;
+    --shadow-card:-0.625rem 1.25rem 1.25rem rgba(0,0,0, 0.08);
+}
+.card-part{
+    background-color: var(--card-component-bg-color);
+    width:100%;
+    max-width:20rem;
+    margin: 0 auto;
+    /*border:3px solid green;*/
+    padding-left:var(--card-part-padding-left);
+    padding-right:var(--card-part-padding-left);
+    padding-top: var(--card-part-padding-top);
+    padding-bottom: var(--card-part-padding-bottom);
+    box-sizing: border-box;
+    display:flex;
+    flex-direction: column;
+    border-radius: var(--card-part-border-radius);
+    box-shadow:var(--shadow-card);
+}
+.img-settings{
+ width:var(--width-of-img);
+ height:var(--height-of-img);
+}
+.img-placement{
+     /*width:80%;*/
+    display:flex;
+    justify-content: flex-end;
+   
+    
+}
+.title-settings{
+  font-size: var(--card-part-title-size);
+  font-weight: 600;
+  color:var(--color-of-dark-text);
+}
+.description-settings{
+    color:var(--color-of-hell-text);
+    font-weight:400;
+    padding-top:var(--description-padding-top);
+    padding-bottom:var(--description-padding-bottom);
+}
