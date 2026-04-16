@@ -14,8 +14,8 @@
     max-width:20rem;
     margin: 0 auto;
     /*border:3px solid green;*/
-    padding-left:var(--card-part-padding-left);
-    padding-right:var(--card-part-padding-left);
+    padding-inline-start:var(--card-part-padding-left);
+    padding-inline-end:var(--card-part-padding-left);
     padding-top: var(--card-part-padding-top);
     padding-bottom: var(--card-part-padding-bottom);
     box-sizing: border-box;
